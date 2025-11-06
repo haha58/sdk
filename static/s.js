@@ -1,0 +1,1 @@
+const str ='不被webpack打包的字符串'
